@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  
+  --color-charcoal: #2A2E33;
+  --color-amber: #E68A3A;
+  --color-slate-grey: #6C7A86;
+  --color-surface: #F5F5F5;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display font-bold uppercase tracking-tight;
+  }
+}
+
+@layer utilities {
+  .bg-chevron {
+    background-image: radial-gradient(circle at 2px 2px, rgba(108, 122, 134, 0.1) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+}
